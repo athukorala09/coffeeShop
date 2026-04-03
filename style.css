@@ -1,0 +1,142 @@
+:root {
+    --primary-brown: #4b2e2a;
+    --gold: #d4a373;
+    --cream: #fdfaf7;
+    --text-dark: #332d2d;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: var(--primary-brown);
+    color: white;
+}
+
+.logo { font-size: 24px; font-weight: bold; color: var(--gold); }
+.nav-links a { color: white; text-decoration: none; margin-left: 25px; font-size: 14px; }
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('dark.avif');
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    color: white;
+}
+
+.hero-content h1 { font-size: 3.5rem; line-height: 1.2; }
+.hero-content span { color: var(--gold); }
+.price-tag { font-size: 1.5rem; margin: 10px 0; }
+.btn-main {
+    background: var(--gold);
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+    display: inline-block;
+}
+
+/* Menu Grid */
+.container { padding: 60px 8%; }
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-bottom: 50px;
+}
+
+.item-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.item-card:hover { transform: translateY(-5px); }
+.item-card img { width: 100%; height: 180px; object-fit: cover; }
+
+.card-info { padding: 15px; }
+.card-info h3 { font-size: 16px; margin-bottom: 10px; }
+.price-btn { display: flex; justify-content: space-between; align-items: center; }
+.price-btn span { font-weight: bold; color: #555; }
+.price-btn a {
+    background: var(--gold);
+    color: white;
+    padding: 5px 12px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+/* Gallery */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.gallery-item { position: relative; border-radius: 10px; overflow: hidden; }
+.gallery-item img { width: 100%; height: 200px; object-fit: cover; }
+.gallery-item span {
+    position: absolute; top: 10px; left: 10px;
+    background: rgba(0,0,0,0.6); color: white;
+    padding: 2px 10px; font-size: 12px; border-radius: 4px;
+}
+
+footer { background: #1a1a1a; color: #777; text-align: center; padding: 40px; }
+.hero {
+    /* පින්තූරය එක් කරන ආකාරය */
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('coffee-bg.jpg');
+    
+    /* පින්තූරය screen එකට ගැලපෙන පරිදි සකස් කිරීම */
+    background-size: cover;       /* රූපය සම්පූර්ණ section එක වැසෙන සේ විශාල කරයි */
+    background-position: center;   /* රූපයේ මැද කොටස පෙන්වයි */
+    background-repeat: no-repeat;  /* රූපය repeat වීම නවත්වයි */
+    
+    height: 80vh;                  /* උස සකස් කිරීම */
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    color: white;
+}
+.btn-cart {
+    background: #d4a373;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-cart:hover {
+    background: #4b2e2a;
+}
+
+input[type="number"] {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-align: center;
+}
